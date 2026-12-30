@@ -511,8 +511,8 @@ h1,
 .hero h1{font-size:clamp(54px,5.3vw,92px);margin-top:22px;margin-bottom:22px}
 .art-frame img{filter:none}.art-frame:after{background:linear-gradient(to top,#090016a6,transparent 38%)}
 .hero-contact{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px;max-width:700px}
-.hero-contact a{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:18px 20px;border:1px solid #2ce2ff66;border-radius:12px;background:#120626;transition:border-color .2s,background .2s}
-.hero-contact a:hover{border-color:#2ce2ff;background:#1b0a38}
+.hero-contact>*{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:18px 20px;border:1px solid #2ce2ff66;border-radius:12px;background:#120626;transition:border-color .2s,background .2s}
+.hero-contact>*:hover{border-color:#2ce2ff;background:#1b0a38}
 .hero-contact small{font:800 11px Inter;letter-spacing:.08em;color:#b9aec8}
 .hero-contact strong{font:800 clamp(29px,2.6vw,42px)/1 "Barlow Condensed",Arial,sans-serif;white-space:nowrap}
 .hero-contact-phone strong{color:#2ce2ff;font-size:clamp(36px,3.3vw,54px)}
@@ -528,3 +528,5 @@ h1,
 }
 .hero-label{width:auto;padding-right:28px}
 @media(max-width:900px){.hero-art{order:-1;margin-top:0;aspect-ratio:1.2}.hero-label,.hero .target{display:none}.art-frame img{object-position:center 62%}}
+.hero-contact-phone a:hover{text-decoration:underline}.hero-contact .hero-contact-phone span{font:800 24px/1.1 "Barlow Condensed",Arial,sans-serif;color:#fff}
+@media(max-width:720px){.review-dots{gap:4px}.review-dot{width:8px}.review-dot.is-active{width:22px}.review-main blockquote{font-size:27px}}
